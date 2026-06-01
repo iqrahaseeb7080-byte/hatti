@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Baba Yaqoob D Hatti | بابا یعقوب دی ہٹّی</title>
+  <meta name="description" content="بابا یعقوب دی ہٹّی — تیتل گروسری اسٹور" />
+  <meta name="theme-color" content="#1a6b3c" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ہٹّی" />
+  <link rel="manifest" href="manifest.json" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --green: #1a6b3c;
+      --green-light: #2e9457;
+      --gold: #d4a017;
+      --cream: #fdf6e3;
+      --brown: #5c3a1e;
+      --red: #c0392b;
+      --white: #ffffff;
+      --shadow: 0 4px 20px rgba(0,0,0,0.12);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--cream);
+      font-family: 'Noto Nastaliq Urdu', serif;
+      color: var(--brown);
+      direction: rtl;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, var(--green) 0%, #0f4a28 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 30px 20px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .header-badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--brown);
+      font-family: 'Playfair Display', serif;
+      font-size: 11px;
+      padding: 4px 14px;
+      border-radius: 20px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      direction: ltr;
+    }
+    .shop-name-ur {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1.4;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+    .shop-name-en {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.8);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      direction: ltr;
+      margin-top: 4px;
+    }
+    .tagline {
+      margin-top: 10px;
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.75);
+    }
+
+    /* ── BANNER ── */
+    .banner {
+      background: var(--gold);
+      color: var(--brown);
+      text-align: center;
+      padding: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      animation: marquee 18s linear infinite;
+    }
+    @keyframes marquee {
+      0%   { letter-spacing: 1px; }
+      50%  { letter-spacing: 3px; }
+      100% { letter-spacing: 1px; }
+    }
+
+    /* ── NAV ── */
+    nav {
+      background: var(--brown);
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: all 0.25s;
+      direction: rtl;
+    }
+    nav a:hover { background: var(--gold); color: var(--brown); border-color: var(--gold); }
+
+    /* ── SECTION TITLE ── */
+    .section-title {
+      text-align: center;
+      padding: 30px 20px 10px;
+    }
+    .section-title h2 {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      font-size: 1.9rem;
+      color: var(--green);
+    }
+    .section-title p {
+      font-family: 'Lato', sans-serif;
+      direction: ltr;
+      color: #888;
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+    .divider {
+      width: 60px; height: 3px;
+      background: var(--gold);
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    /* ── GRID ── */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 16px;
+      padding: 20px 20px 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background: var(--white);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: transform 0.25s, box-shadow 0.25s;
+      cursor: pointer;
+      position: relative;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+    .card-emoji {
+      font-size: 3.2rem;
+      text-align: center;
+      padding: 22px 10px 10px;
+      background: linear-gradient(180deg, #f0faf4 0%, #fff 100%);
+      line-height: 1;
+    }
+    .card-body { padding: 10px 12px 14px; text-align: center; }
+    .card-ur {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      font-size: 1.05rem;
+      color: var(--brown);
+      line-height: 1.5;
+    }
+    .card-en {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.78rem;
+      color: #888;
+      direction: ltr;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 2px;
+    }
+    .card-price {
+      margin-top: 8px;
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      font-family: 'Lato', sans-serif;
+      font-size: 0.8rem;
+      padding: 3px 10px;
+      border-radius: 20px;
+      direction: ltr;
+    }
+    .badge-new {
+      position: absolute;
+      top: 10px; left: 10px;
+      background: var(--red);
+      color: #fff;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.65rem;
+      padding: 2px 7px;
+      border-radius: 10px;
+      direction: ltr;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .badge-sale {
+      position: absolute;
+      top: 10px; left: 10px;
+      background: var(--gold);
+      color: var(--brown);
+      font-family: 'Lato', sans-serif;
+      font-size: 0.65rem;
+      padding: 2px 7px;
+      border-radius: 10px;
+      direction: ltr;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* ── CATEGORY LABEL ── */
+    .cat-label {
+      background: var(--green);
+      color: var(--white);
+      text-align: center;
+      padding: 8px 20px;
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 10px 20px 0;
+      border-radius: 10px;
+      max-width: 1100px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .cat-label span {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      direction: ltr;
+      opacity: 0.8;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-right: 10px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--green);
+      color: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 24px 20px;
+    }
+    footer .foot-name {
+      font-size: 1.4rem;
+      color: var(--gold);
+      font-family: 'Noto Nastaliq Urdu', serif;
+    }
+    footer .foot-info {
+      font-family: 'Lato', sans-serif;
+      direction: ltr;
+      font-size: 0.85rem;
+      margin-top: 8px;
+      color: rgba(255,255,255,0.7);
+    }
+
+    /* ── SEARCH ── */
+    .search-wrap {
+      max-width: 500px;
+      margin: 20px auto 0;
+      padding: 0 20px;
+      display: flex;
+      gap: 8px;
+    }
+    .search-wrap input {
+      flex: 1;
+      padding: 10px 16px;
+      border: 2px solid var(--green);
+      border-radius: 30px;
+      font-family: 'Noto Nastaliq Urdu', serif;
+      font-size: 0.95rem;
+      outline: none;
+      direction: rtl;
+      background: var(--white);
+      color: var(--brown);
+    }
+    .search-wrap button {
+      background: var(--green);
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+    }
+
+    @media(max-width:480px) {
+      .shop-name-ur { font-size: 2rem; }
+      .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 14px; }
+    }
+
+    /* ── INSTALL BANNER ── */
+    #install-banner {
+      display: none;
+      background: linear-gradient(135deg, #0f4a28, #1a6b3c);
+      color: #fff;
+      padding: 12px 20px;
+      text-align: center;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 3px solid #d4a017;
+    }
+    #install-banner.show { display: flex; }
+    #install-banner p { font-family: 'Noto Nastaliq Urdu', serif; font-size: 0.9rem; margin: 0; }
+    #install-btn {
+      background: #d4a017; color: #5c3a1e; border: none;
+      padding: 8px 20px; border-radius: 20px;
+      font-family: 'Lato', sans-serif; font-size: 0.85rem; font-weight: 700;
+      cursor: pointer; letter-spacing: 1px;
+    }
+    #dismiss-btn {
+      background: transparent; color: rgba(255,255,255,0.6);
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 6px 14px; border-radius: 20px;
+      font-family: 'Lato', sans-serif; font-size: 0.78rem; cursor: pointer;
+    }
+    .bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: #5c3a1e; display: flex; justify-content: space-around;
+      padding: 8px 0 12px; z-index: 999; box-shadow: 0 -3px 15px rgba(0,0,0,0.2);
+    }
+    .bottom-nav a {
+      color: rgba(255,255,255,0.6); text-decoration: none;
+      display: flex; flex-direction: column; align-items: center;
+      font-family: 'Lato', sans-serif; font-size: 0.62rem;
+      letter-spacing: 0.5px; gap: 3px; transition: color 0.2s;
+    }
+    .bottom-nav a:hover, .bottom-nav a.active { color: #d4a017; }
+    .bottom-nav .icon { font-size: 1.3rem; }
+    body { padding-bottom: 70px; }
+  </style>
+</head>
+<body>
+
+<!-- INSTALL BANNER -->
+<div id="install-banner">
+  <p>📲 اس ایپ کو اپنے موبائل میں انسٹال کریں</p>
+  <button id="install-btn">Install App</button>
+  <button id="dismiss-btn">بعد میں</button>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-badge">Since 2024 · Trusted Quality</div>
+  <div class="shop-name-ur">بابا یعقوب دی ہٹّی</div>
+  <div class="shop-name-en">Baba Yaqoob D Hatti</div>
+
+</header>
+
+<!-- BANNER -->
+<div class="banner">🌿 تازہ اشیاء روزانہ دستیاب ہیں &nbsp;|&nbsp; Fresh Items Available Daily &nbsp;|&nbsp; 🛒 گھریلو ضرورت کی ہر چیز یہاں ملتی ہے</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#flour">آٹا دالیں</a>
+  <a href="#oil">تیل مسالہ</a>
+  <a href="#rice">چاول</a>
+  <a href="#dairy">ڈیری</a>
+  <a href="#snacks">ناشتہ</a>
+  <a href="#cleaning">صفائی</a>
+  <a href="#beverage">مشروبات</a>
+</nav>
+
+<!-- SEARCH -->
+<div class="search-wrap">
+  <input type="text" placeholder="آئٹم تلاش کریں... Search item..." id="searchInput" oninput="filterCards()" />
+  <button onclick="filterCards()">تلاش</button>
+</div>
+
+<!-- ══════════════ FLOUR & PULSES ══════════════ -->
+<div class="section-title" id="flour">
+  <h2>آٹا، دالیں اور اناج</h2>
+  <p>Flour, Pulses & Grains</p>
+  <div class="divider"></div>
+</div>
+<div class="grid" id="grid-flour">
+  <div class="card" data-name="گندم آٹا wheat flour">
+    <div class="card-emoji">🌾</div>
+    <div class="card-body">
+      <div class="card-ur">گندم آٹا</div>
+      <div class="card-en">Wheat Flour</div>
+      <div class="card-price">Rs 120 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="مکئی آٹا maize corn flour">
+    <div class="card-emoji">🌽</div>
+    <div class="card-body">
+      <div class="card-ur">مکئی آٹا</div>
+      <div class="card-en">Maize Flour</div>
+      <div class="card-price">Rs 90 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="مسور دال red lentil">
+    <div class="card-emoji">🟠</div>
+    <div class="card-body">
+      <div class="card-ur">مسور دال</div>
+      <div class="card-en">Red Lentil</div>
+      <div class="card-price">Rs 180 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="مونگ دال moong dal green lentil">
+    <div class="card-emoji">🟢</div>
+    <div class="card-body">
+      <div class="card-ur">مونگ دال</div>
+      <div class="card-en">Moong Dal</div>
+      <div class="card-price">Rs 200 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="چنے kabuli chana chickpea">
+    <span class="badge-sale">SALE</span>
+    <div class="card-emoji">🫘</div>
+    <div class="card-body">
+      <div class="card-ur">چنے</div>
+      <div class="card-en">Chickpeas</div>
+      <div class="card-price">Rs 160 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="ارہر دال toor dal pigeon pea">
+    <div class="card-emoji">🫛</div>
+    <div class="card-body">
+      <div class="card-ur">ارہر دال</div>
+      <div class="card-en">Toor Dal</div>
+      <div class="card-price">Rs 220 / kg</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ OIL & SPICES ══════════════ -->
+<div class="section-title" id="oil">
+  <h2>تیل اور مسالہ جات</h2>
+  <p>Cooking Oil & Spices</p>
+  <div class="divider"></div>
+</div>
+<div class="grid" id="grid-oil">
+  <div class="card" data-name="سرسوں تیل mustard oil">
+    <div class="card-emoji">🫙</div>
+    <div class="card-body">
+      <div class="card-ur">سرسوں تیل</div>
+      <div class="card-en">Mustard Oil</div>
+      <div class="card-price">Rs 350 / L</div>
+    </div>
+  </div>
+  <div class="card" data-name="گھی desi ghee clarified butter">
+    <span class="badge-new">NEW</span>
+    <div class="card-emoji">🧈</div>
+    <div class="card-body">
+      <div class="card-ur">دیسی گھی</div>
+      <div class="card-en">Desi Ghee</div>
+      <div class="card-price">Rs 1800 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="لال مرچ red chili powder mirch">
+    <div class="card-emoji">🌶️</div>
+    <div class="card-body">
+      <div class="card-ur">لال مرچ</div>
+      <div class="card-en">Red Chilli</div>
+      <div class="card-price">Rs 400 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="ہلدی turmeric haldi">
+    <div class="card-emoji">🟡</div>
+    <div class="card-body">
+      <div class="card-ur">ہلدی</div>
+      <div class="card-en">Turmeric</div>
+      <div class="card-price">Rs 250 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="نمک salt">
+    <div class="card-emoji">🧂</div>
+    <div class="card-body">
+      <div class="card-ur">نمک</div>
+      <div class="card-en">Salt</div>
+      <div class="card-price">Rs 50 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="گرم مسالہ garam masala mixed spices">
+    <div class="card-emoji">🫚</div>
+    <div class="card-body">
+      <div class="card-ur">گرم مسالہ</div>
+      <div class="card-en">Garam Masala</div>
+      <div class="card-price">Rs 300 / 100g</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ RICE ══════════════ -->
+<div class="section-title" id="rice">
+  <h2>چاول اور اناج</h2>
+  <p>Rice & Grains</p>
+  <div class="divider"></div>
+</div>
+<div class="grid" id="grid-rice">
+  <div class="card" data-name="باسمتی چاول basmati rice">
+    <span class="badge-sale">SALE</span>
+    <div class="card-emoji">🍚</div>
+    <div class="card-body">
+      <div class="card-ur">باسمتی چاول</div>
+      <div class="card-en">Basmati Rice</div>
+      <div class="card-price">Rs 280 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="سیلا چاول sela rice parboiled">
+    <div class="card-emoji">🍱</div>
+    <div class="card-body">
+      <div class="card-ur">سیلا چاول</div>
+      <div class="card-en">Sela Rice</div>
+      <div class="card-price">Rs 200 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="سوجی suji semolina">
+    <div class="card-emoji">🫙</div>
+    <div class="card-body">
+      <div class="card-ur">سوجی</div>
+      <div class="card-en">Semolina</div>
+      <div class="card-price">Rs 100 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="جو barley jau">
+    <div class="card-emoji">🌿</div>
+    <div class="card-body">
+      <div class="card-ur">جو</div>
+      <div class="card-en">Barley</div>
+      <div class="card-price">Rs 80 / kg</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ DAIRY ══════════════ -->
+<div class="section-title" id="dairy">
+  <h2>ڈیری اور انڈے</h2>
+  <p>Dairy & Eggs</p>
+  <div class="divider"></div>
+</div>
+<div class="grid" id="grid-dairy">
+  <div class="card" data-name="دودھ milk fresh">
+    <div class="card-emoji">🥛</div>
+    <div class="card-body">
+      <div class="card-ur">تازہ دودھ</div>
+      <div class="card-en">Fresh Milk</div>
+      <div class="card-price">Rs 120 / L</div>
+    </div>
+  </div>
+  <div class="card" data-name="انڈے eggs">
+    <div class="card-emoji">🥚</div>
+    <div class="card-body">
+      <div class="card-ur">انڈے</div>
+      <div class="card-en">Eggs</div>
+      <div class="card-price">Rs 30 / each</div>
+    </div>
+  </div>
+  <div class="card" data-name="مکھن butter">
+    <div class="card-emoji">🧈</div>
+    <div class="card-body">
+      <div class="card-ur">مکھن</div>
+      <div class="card-en">Butter</div>
+      <div class="card-price">Rs 250 / 100g</div>
+    </div>
+  </div>
+  <div class="card" data-name="پنیر paneer cheese">
+    <span class="badge-new">NEW</span>
+    <div class="card-emoji">🧀</div>
+    <div class="card-body">
+      <div class="card-ur">پنیر</div>
+      <div class="card-en">Paneer</div>
+      <div class="card-price">Rs 500 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="دہی yogurt curd">
+    <div class="card-emoji">🫙</div>
+    <div class="card-body">
+      <div class="card-ur">دہی</div>
+      <div class="card-en">Yogurt</div>
+      <div class="card-price">Rs 80 / 500g</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ SNACKS ══════════════ -->
+<div class="section-title" id="snacks">
+  <h2>ناشتہ اور بسکٹ</h2>
+  <p>Snacks & Biscuits</p>
+  <div class="divider"></div>
+</div>
+<div class="grid" id="grid-snacks">
+  <div class="card" data-name="بسکٹ biscuit cookies">
+    <div class="card-emoji">🍪</div>
+    <div class="card-body">
+      <div class="card-ur">بسکٹ</div>
+      <div class="card-en">Biscuits</div>
+      <div class="card-price">Rs 50 / pack</div>
+    </div>
+  </div>
+  <div class="card" data-name="چپس chips crisps snack">
+    <div class="card-emoji">🥔</div>
+    <div class="card-body">
+      <div class="card-ur">چپس</div>
+      <div class="card-en">Chips</div>
+      <div class="card-price">Rs 40 / pack</div>
+    </div>
+  </div>
+  <div class="card" data-name="شکر چینی sugar">
+    <div class="card-emoji">🍬</div>
+    <div class="card-body">
+      <div class="card-ur">چینی</div>
+      <div class="card-en">Sugar</div>
+      <div class="card-price">Rs 130 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="چائے پتی tea chai black">
+    <span class="badge-sale">SALE</span>
+    <div class="card-emoji">🍵</div>
+    <div class="card-body">
+      <div class="card-ur">چائے پتی</div>
+      <div class="card-en">Tea Leaves</div>
+      <div class="card-price">Rs 200 / 250g</div>
+    </div>
+  </div>
+  <div class="card" data-name="شہد honey">
+    <div class="card-emoji">🍯</div>
+    <div class="card-body">
+      <div class="card-ur">شہد</div>
+      <div class="card-en">Honey</div>
+      <div class="card-price">Rs 700 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="مربہ jam jelly marmalade">
+    <div class="card-emoji">🫙</div>
+    <div class="card-body">
+      <div class="card-ur">مربہ / جیم</div>
+      <div class="card-en">Jam / Jelly</div>
+      <div class="card-price">Rs 150 / jar</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ CLEANING ══════════════ -->
+<div class="section-title" id="cleaning">
+  <h2>صفائی کا سامان</h2>
+  <p>Cleaning & Household</p>
+  <div class="divider"></div>
+</div>
+<div class="grid" id="grid-cleaning">
+  <div class="card" data-name="صابن soap bar wash">
+    <div class="card-emoji">🧼</div>
+    <div class="card-body">
+      <div class="card-ur">صابن</div>
+      <div class="card-en">Soap Bar</div>
+      <div class="card-price">Rs 60 / bar</div>
+    </div>
+  </div>
+  <div class="card" data-name="ڈٹرجنٹ washing powder detergent">
+    <div class="card-emoji">🧺</div>
+    <div class="card-body">
+      <div class="card-ur">واشنگ پاؤڈر</div>
+      <div class="card-en">Washing Powder</div>
+      <div class="card-price">Rs 250 / kg</div>
+    </div>
+  </div>
+  <div class="card" data-name="ٹشو tissue paper towel">
+    <div class="card-emoji">🧻</div>
+    <div class="card-body">
+      <div class="card-ur">ٹشو پیپر</div>
+      <div class="card-en">Tissue Paper</div>
+      <div class="card-price">Rs 80 / roll</div>
+    </div>
+  </div>
+  <div class="card" data-name="موم بتی candle batti">
+    <div class="card-emoji">🕯️</div>
+    <div class="card-body">
+      <div class="card-ur">موم بتی</div>
+      <div class="card-en">Candle</div>
+      <div class="card-price">Rs 30 / each</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ BEVERAGES ══════════════ -->
+<div class="section-title" id="beverage">
+  <h2>مشروبات</h2>
+  <p>Beverages & Drinks</p>
+  <div class="divider"></div>
+</div>
+<div class="grid" id="grid-beverage">
+  <div class="card" data-name="پانی mineral water bottle">
+    <div class="card-emoji">💧</div>
+    <div class="card-body">
+      <div class="card-ur">منرل واٹر</div>
+      <div class="card-en">Mineral Water</div>
+      <div class="card-price">Rs 50 / bottle</div>
+    </div>
+  </div>
+  <div class="card" data-name="جوس juice fruit drink">
+    <div class="card-emoji">🧃</div>
+    <div class="card-body">
+      <div class="card-ur">فروٹ جوس</div>
+      <div class="card-en">Fruit Juice</div>
+      <div class="card-price">Rs 80 / pack</div>
+    </div>
+  </div>
+  <div class="card" data-name="کولڈ ڈرنک cold drink soda cola">
+    <div class="card-emoji">🥤</div>
+    <div class="card-body">
+      <div class="card-ur">کولڈ ڈرنک</div>
+      <div class="card-en">Cold Drink</div>
+      <div class="card-price">Rs 70 / bottle</div>
+    </div>
+  </div>
+  <div class="card" data-name="لسی lassi yogurt drink">
+    <div class="card-emoji">🥛</div>
+    <div class="card-body">
+      <div class="card-ur">لسی</div>
+      <div class="card-en">Lassi</div>
+      <div class="card-price">Rs 60 / glass</div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-name">بابا یعقوب دی ہٹّی — تیتل</div>
+  <div class="foot-info">📍 Tittal, Punjab, Pakistan &nbsp;|&nbsp; 📞 03XX-XXXXXXX</div>
+  <div class="foot-info" style="margin-top:6px; font-family:'Noto Nastaliq Urdu',serif; font-size:0.85rem;">
+    گھریلو ضروریات کی ہر چیز ایک جگہ پر دستیاب
+  </div>
+</footer>
+
+
+<script>
+  // PWA Install
+  let deferredPrompt;
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    document.getElementById('install-banner').classList.add('show');
+  });
+  document.getElementById('install-btn').addEventListener('click', async () => {
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      const { outcome } = await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      document.getElementById('install-banner').classList.remove('show');
+    }
+  });
+  document.getElementById('dismiss-btn').addEventListener('click', () => {
+    document.getElementById('install-banner').classList.remove('show');
+  });
+
+  // Search
+  function filterCards() {
+    const q = document.getElementById('searchInput').value.toLowerCase();
+    document.querySelectorAll('.card').forEach(card => {
+      const name = card.getAttribute('data-name') || '';
+      card.style.display = name.toLowerCase().includes(q) ? '' : 'none';
+    });
+  }
+
+  // Bottom nav active
+  const navLinks = document.querySelectorAll('.bottom-nav a');
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.forEach(l => l.classList.remove('active'));
+      link.classList.add('active');
+    });
+  });
+
+  // Register service worker
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+</script>
+
+
+
+<!-- BOTTOM NAV -->
+<nav class="bottom-nav">
+  <a href="#flour" class="active"><span class="icon">🌾</span>آٹا دالیں</a>
+  <a href="#oil"><span class="icon">🫙</span>تیل مسالہ</a>
+  <a href="#dairy"><span class="icon">🥛</span>ڈیری</a>
+  <a href="#snacks"><span class="icon">🍪</span>ناشتہ</a>
+  <a href="#beverage"><span class="icon">🥤</span>مشروبات</a>
+</nav>
+
+</body>
+</html>
